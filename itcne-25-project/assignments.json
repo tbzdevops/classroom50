@@ -402,6 +402,28 @@
         "source": "auto-detected"
       },
       "max_group_size": 5
+    },
+    {
+      "slug": "tag18-praxis",
+      "name": "Tag 18 Praxis",
+      "mode": "individual",
+      "autograder": "default",
+      "feedback_pr": true,
+      "no_autograder": true,
+      "copy_about": true,
+      "copy_topics": true,
+      "template": {
+        "owner": "tbzdevops",
+        "repo": "praxis-day18",
+        "branch": "main"
+      },
+      "available_from": "2026-11-29T23:00:00Z",
+      "available_from_meta": {
+        "input": "2026-11-30T00:00:00",
+        "zone": "Europe/Zurich",
+        "offset": "+01:00",
+        "source": "auto-detected"
+      }
     }
   ]
 }
