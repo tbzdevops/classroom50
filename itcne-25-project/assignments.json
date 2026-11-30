@@ -402,22 +402,6 @@
         "source": "auto-detected"
       },
       "max_group_size": 5
-    },
-    {
-      "slug": "tag-18-praxis",
-      "name": "Tag 18 Praxis - Kubernetesclustersetup",
-      "mode": "group",
-      "autograder": "default",
-      "feedback_pr": true,
-      "no_autograder": true,
-      "copy_about": true,
-      "copy_topics": true,
-      "template": {
-        "owner": "tbzdevops",
-        "repo": "praxis-day18",
-        "branch": "main"
-      },
-      "max_group_size": 25
     }
   ]
 }
