@@ -405,7 +405,7 @@
     },
     {
       "slug": "tag18-praxis",
-      "name": "Tag 18 Praxis",
+      "name": "Tag 18 Praxis - Kubernetes Cluster setup",
       "mode": "individual",
       "autograder": "default",
       "feedback_pr": true,
