@@ -478,6 +478,37 @@
           "kind": "commit"
         }
       ]
+    },
+    "tag18-praxis": {
+      "type": "individual",
+      "entries": [],
+      "collected_at": "2026-11-30T17:55:18Z",
+      "detected": [
+        {
+          "owner": "Haisbsaifi",
+          "count": 1,
+          "latest_datetime": "2026-11-30T17:30:42Z",
+          "kind": "commit"
+        },
+        {
+          "owner": "jakovljevicnikola",
+          "count": 3,
+          "latest_datetime": "2026-11-30T17:44:59Z",
+          "kind": "commit"
+        },
+        {
+          "owner": "jasmin-idrizi",
+          "count": 11,
+          "latest_datetime": "2026-11-30T17:50:03Z",
+          "kind": "commit"
+        },
+        {
+          "owner": "JJotace",
+          "count": 2,
+          "latest_datetime": "2026-11-30T17:47:34Z",
+          "kind": "commit"
+        }
+      ]
     }
   }
 }
